@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Multilingual Translator</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🌍 AI Multilingual Translator</h1>
+
+        <p class="subtitle">
+            Translate text into English, Hindi, Telugu and Odia
+        </p>
+
+        <textarea
+            id="inputText"
+            placeholder="Type your text here..."></textarea>
+
+        <button onclick="translateText()">
+            🚀 Translate
+        </button>
+
+        <div id="resultSection">
+
+            <div class="language-box">
+                <h3>🔍 Detected Language</h3>
+                <p id="detectedLanguage"></p>
+            </div>
+
+            <div class="language-box">
+                <h3>🇺🇸 English</h3>
+                <p id="english"></p>
+            </div>
+
+            <div class="language-box">
+                <h3>🇮🇳 Hindi</h3>
+                <p id="hindi"></p>
+            </div>
+
+            <div class="language-box">
+                <h3>🇮🇳 Telugu</h3>
+                <p id="telugu"></p>
+            </div>
+
+            <div class="language-box">
+                <h3>🇮🇳 Odia</h3>
+                <p id="odia"></p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>
